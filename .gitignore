@@ -1,1 +1,8 @@
-
+__pycache__/
+*.pyc
+.env
+data/cuentas.json
+*.png
+*.jpg
+.venv/
+venv/
